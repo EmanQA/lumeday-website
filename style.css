@@ -8,7 +8,7 @@ footer{border-top:1px solid #39312e;font-size:.9rem}
 nav a,.brand{text-decoration:none;font-weight:600}
 nav a:hover,nav a[aria-current]{color:#ff8868;text-decoration:underline}
 .brand{font-size:1.55rem;letter-spacing:-.06em;gap:9px}
-.brand:before{content:'';background:repeating-conic-gradient(#eb7050 0 9deg,transparent 9deg 18deg);border-radius:50%;width:34px;height:34px;mask:radial-gradient(transparent 23%,black 24%)}
+.brand img{width:38px;height:38px;border-radius:23%;display:block}
 main{margin:clamp(46px,7vw,100px) auto}
 article{max-width:680px;margin:auto}
 h1,h2,p{margin:0 0 1.25rem}
@@ -38,7 +38,7 @@ summary{font-size:1.18rem;font-weight:600}
 @media(max-width:760px){.hero{grid-template-columns:1fr;gap:40px}
 nav{gap:15px;font-size:.92rem}
 .brand{font-size:1.25rem}
-.brand:before{width:25px;height:25px}
+.brand img{width:30px;height:30px}
 header,footer{gap:8px}
 footer{flex-wrap:wrap}
 h1{font-size:clamp(2.5rem,12vw,4rem)}
@@ -64,3 +64,5 @@ footer{font-size:.8rem}
 .list{padding:15px}
 }
 
+
+.hero small{line-height:1.55;letter-spacing:.075em;text-wrap:balance}
